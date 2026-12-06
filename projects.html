@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="G K Deeksha - Projects">
+  <title>Projects | G K Deeksha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="profile">
+      <div class="photo-wrap">
+        <div class="photo" title="Click to add or change your profile photo">
+          <span class="monogram">GKD</span>
+          <img src="images/profile.jpg" alt="G K Deeksha">
+          <span class="photo-hover-tip">Change Photo</span>
+        </div>
+        <button class="photo-edit" type="button" aria-label="Upload profile image" title="Upload profile image">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+        </button>
+      </div>
+      <h2>G K Deeksha</h2>
+      <p class="role">CSE Student · Web Developer</p>
+      <span class="status-pill"><span class="dot"></span>Open to Opportunities</span>
+    </div>
+    <nav aria-label="Primary">
+      <a href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+        Dashboard
+      </a>
+      <a href="about.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+        Bio-data
+      </a>
+      <a href="resume.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+        Resume
+      </a>
+      <a href="projects.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        Projects
+      </a>
+      <a href="certificates.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        Certificates
+      </a>
+      <a href="contact.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Contact
+      </a>
+    </nav>
+    <div class="side-foot">
+      <a href="https://github.com/deeksha0208" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/g-k-deeksha-105479331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+      <div class="top-title">
+        <span class="top-eyebrow">Portfolio / Selected Work</span>
+        <h1>Projects</h1>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="theme" aria-label="Toggle theme"></button>
+      </div>
+    </header>
+
+    <main class="content">
+      <div class="filter-bar fade" data-scope="#projectsGrid">
+        <div class="filter-pills">
+          <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
+          <button class="filter-btn" type="button" data-filter="web">Frontend Web</button>
+          <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack</button>
+          <button class="filter-btn" type="button" data-filter="python">Python</button>
+        </div>
+        <span class="note">3 featured builds</span>
+      </div>
+
+      <section class="grid g3" id="projectsGrid">
+        <article class="card tile fade" style="--c:#ff5e57" data-category="web">
+          <div class="tile-head">
+            <span class="em">🛡️</span>
+            <span class="tile-num">01</span>
+          </div>
+          <h4>CIVISAFE</h4>
+          <p>Public-safety reporting platform for reporting hazards, tracking complaints and monitoring resolution progress.</p>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip" style="--c:#ff5e57">HTML · CSS · JavaScript</span>
+          </div>
+        </article>
+
+        <article class="card tile fade" style="--c:#00b8a9" data-category="fullstack">
+          <div class="tile-head">
+            <span class="em">🎓</span>
+            <span class="tile-num">02</span>
+          </div>
+          <h4>Student Management System</h4>
+          <p>Web application for organising student information and managing academic records.</p>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip" style="--c:#00b8a9">JavaScript · Node.js · Database</span>
+          </div>
+        </article>
+
+        <article class="card tile fade" style="--c:#6c5ce7" data-category="python web">
+          <div class="tile-head">
+            <span class="em">🌍</span>
+            <span class="tile-num">03</span>
+          </div>
+          <h4>Trip Planner</h4>
+          <p>Travel-planning project to explore destinations and organise trip ideas.</p>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip" style="--c:#6c5ce7">Python · Web Development</span>
+          </div>
+          <a class="tile-link" href="https://github.com/deeksha0208/tripplanner" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>Designed &amp; Built by G K Deeksha 💜</span>
+      <span>© <span id="year"></span> All Rights Reserved.</span>
+    </footer>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
